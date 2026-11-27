@@ -12,6 +12,7 @@ body{background:radial-gradient(ellipse at 50% 40%,#3b7fd4 0%,#1d4f9a 60%,#12356
 .book{position:relative;flex-shrink:0;transform-style:preserve-3d;transition:transform .6s ease}
 .leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.45,.05,.25,1);cursor:pointer}
 .leaf.flipped{transform:rotateY(-180deg)}
+.leaf.flipped .front,.leaf:not(.flipped) .back{pointer-events:none}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#fff}
 .face img{width:100%;height:100%;display:block;pointer-events:none}
 .front{border-radius:0 4px 4px 0;box-shadow:inset 18px 0 24px -18px rgba(0,0,0,.35)}
